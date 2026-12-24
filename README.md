@@ -66,7 +66,7 @@ ESP32 sensors detect 802.11 deauthentication attacks and report over encrypted B
 ## 🎓 Education & certifications
 
 - **Postgraduate Specialization in IoT**, Universidad de Buenos Aires (UBA)
-- **Electronics Engineering degree, Telecommunications major**, URBE, Venezuela (ranked 2nd of 45 in the class)
+- **Electronics Engineering degree, Telecommunications major**, URBE, Venezuela (ranked 2nd of 45 in the class; Honorable Mention at a 2014 university innovation fair)
 - **Diplomas in Cybersecurity Tools and Network Security**, Universidad de Santiago de Chile (USACH)
 - **MikroTik MTCSE and MTCNA** (2023)
 - **CEH v13** *(in progress)*
