@@ -33,7 +33,7 @@ On-premises LLM voice pipeline over SIP/RTP (Faster-Whisper, Ollama, LangChain, 
 
 - **No tool access for the LLM:** code, not the model, controls consent, data capture and actions
 - **Layered guardrails:** prompt-injection detection, per-session canary tokens and output validation, mapped to the OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF
-- **Tested at scale:** 800+ real calls, including adversarial ones, and 6,600+ automated tests
+- **Tested at scale:** 988 test calls, including adversarial ones, and 7,400+ automated tests
 
 <sub>Source code is private (company project).</sub>
 
@@ -66,9 +66,9 @@ ESP32 sensors detect 802.11 deauthentication attacks and report over encrypted B
 ## 🎓 Education & certifications
 
 - **Postgraduate Specialization in IoT**, Universidad de Buenos Aires (UBA)
-- **Electronics Engineering degree, Telecommunications major**, URBE, Venezuela (with honors)
+- **Electronics Engineering degree, Telecommunications major**, URBE, Venezuela (ranked 2nd of 45 in the class)
 - **Diplomas in Cybersecurity Tools and Network Security**, Universidad de Santiago de Chile (USACH)
-- **MikroTik Certified Security Engineer (MTCSE)**
+- **MikroTik MTCSE and MTCNA** (2023)
 - **CEH v13** *(in progress)*
 
 ## 📊 GitHub stats
